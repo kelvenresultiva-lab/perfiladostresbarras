@@ -305,7 +305,10 @@ header .nav .out:hover{background:#fff;color:var(--dark)}
 .burger{background:#0e0f11;border-color:#33373d}.burger i{background:#fff}
 @media(max-width:900px){header .nav ul{background:#0e0f11;border-top-color:#22252a}header .nav ul li a{border-bottom-color:#22252a}}
 /* ===== FAQ preto e branco ===== */
-.faq3{background:radial-gradient(ellipse 70% 55% at 85% 100%,rgba(255,255,255,.22),transparent 70%),radial-gradient(ellipse 60% 40% at 10% 0%,rgba(255,255,255,.06),transparent 70%),linear-gradient(180deg,#0e0f11 0%,#1c1e22 45%,#55585e 100%)}
+.faq3{position:relative;background:#0e0f11;overflow:hidden;isolation:isolate}
+.faq3:before,.faq3:after{content:"";position:absolute;z-index:-1;pointer-events:none;background:url(img/hero-desktop.webp) no-repeat;filter:invert(1) grayscale(1) contrast(1.2);opacity:.09}
+.faq3:before{right:-8%;bottom:-4%;width:75%;height:85%;background-size:cover;background-position:right bottom}
+.faq3:after{left:-14%;top:-6%;width:60%;height:60%;background-size:cover;background-position:right center;transform:scaleX(-1) rotate(180deg);opacity:.05}
 .sec .fq3-l{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:6px;padding:9px 18px;font-size:.62rem}
 .sec h2.fq3-t{color:#fff;font-weight:400;font-size:clamp(1.9rem,3.2vw,2.5rem)}
 .fq3-line{display:block;width:300px;max-width:70%;height:1px;margin:20px auto 0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent)}
@@ -315,7 +318,7 @@ header .nav .out:hover{background:#fff;color:var(--dark)}
 .fq3 summary:after{content:"+";flex:none;width:16px;height:16px;border-radius:50%;background:var(--dark);color:#fff;font-size:.75rem;line-height:16px;text-align:center;margin-top:4px;transition:.25s}
 .fq3 details[open] summary:after{content:"+";transform:rotate(45deg)}
 .fq3 details p{font-size:.88rem;color:#2a2c30;margin-top:16px;max-width:92%}
-@media(max-width:900px){.fq3 details{padding:20px 18px}.fq3 summary{font-size:.95rem}}
+@media(max-width:900px){.fq3 details{padding:20px 18px}.faq3:before{width:150%;right:-50%;height:55%}.faq3:after{width:130%;height:40%}.fq3 summary{font-size:.95rem}}
 </style>
 </head>
 <body>
