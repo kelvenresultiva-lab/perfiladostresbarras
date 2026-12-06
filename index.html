@@ -272,14 +272,39 @@ footer a:hover{color:#fff}
  .ci{justify-content:center;text-align:left}
  .logo span,.nav .out{white-space:nowrap}.nav .out{padding:8px 14px;font-size:.68rem}.nav{padding:10px 10px 10px 16px}
 }
+/* ===== menu branco ===== */
+header{top:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 4px 24px rgba(20,26,36,.06)}
+header .nav{background:none;backdrop-filter:none;border:0;border-radius:0;padding:14px 0}
+header .logo{color:var(--dark)}
+header .nav ul{color:var(--dark);font-weight:500}
+header .nav ul a:hover{color:var(--red)}
+.nav-r{display:flex;align-items:center;gap:10px}
+header .nav .out{background:var(--red);border:0;color:#fff;border-radius:0;padding:12px 20px}
+header .nav .out:hover{background:var(--dark);color:#fff}
+.burger{display:none;width:42px;height:40px;border:1px solid var(--line);background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger i{display:block;width:18px;height:2px;background:var(--dark);transition:.25s}
+header.open .burger i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+header.open .burger i:nth-child(2){opacity:0}
+header.open .burger i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hero{padding-top:110px}
+@media(max-width:900px){
+ .burger{display:flex}
+ header .nav{padding:10px 0}
+ header .nav ul{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 14px 24px rgba(20,26,36,.08);max-height:0;overflow:hidden;transition:max-height .3s}
+ header.open .nav ul{max-height:320px}
+ header .nav ul li a{display:block;padding:14px 4%;border-bottom:1px solid var(--line);text-align:center}
+ header .nav .out{padding:11px 12px;font-size:.66rem}
+ .hero{padding-top:100px}
+}
+@media(max-width:360px){header .nav .out{display:none}}
 </style>
 </head>
 <body>
 
 <header><div class="wrap nav">
  <a href="#" class="logo"><svg viewBox="0 0 40 34"><defs><clipPath id="tri"><path d="M20 2 39 32H1z"/></clipPath></defs><g clip-path="url(#tri)" fill="#d42a2f"><rect y="0" width="40" height="11"/><rect y="13.5" width="40" height="8"/><rect y="24" width="40" height="10"/></g></svg><span><small>PERFILADOS</small>TRÊS BARRAS</span></a>
- <ul><li><a href="#">Home</a></li><li><a href="#segmentos">Produtos</a></li><li><a href="#cases">Atendemos</a></li><li><a href="#processo">Como comprar</a></li><li><a href="#faq">FAQ</a></li></ul>
- <a href="https://wa.me/5531981050917" target="_blank" class="out">Fazer orçamento</a>
+ <ul onclick="document.querySelector('header').classList.remove('open')"><li><a href="#">Home</a></li><li><a href="#segmentos">Produtos</a></li><li><a href="#cases">Atendemos</a></li><li><a href="#processo">Como comprar</a></li><li><a href="#faq">FAQ</a></li></ul>
+ <div class="nav-r"><a href="https://wa.me/5531981050917" target="_blank" class="out">Fazer orçamento</a><button class="burger" aria-label="Abrir menu" onclick="document.querySelector('header').classList.toggle('open')"><i></i><i></i><i></i></button></div>
 </div></header>
 
 <section class="hero"><div class="wrap">
