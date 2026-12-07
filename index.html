@@ -374,6 +374,23 @@ h2.dp-t{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:500;letter-spacing:-.015e
 .dp-dots{margin:0 0 28px}
 .dp-note{font-size:.78rem;color:var(--txt);margin-top:16px}.dp-note b{color:var(--dark)}
 @media(max-width:900px){.dp{width:72vw}.dp-view{-webkit-mask-image:none;mask-image:none}}
+/* ===== sobre a empresa ===== */
+.about{background:#fbfaf9;padding:100px 0}
+.ab{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.sec h2.ab-t,h2.ab-t{font-size:clamp(2.8rem,5.4vw,4.4rem);font-weight:400;letter-spacing:-.02em;line-height:1;margin:4px 0 22px}
+.ab-t b{color:var(--red);font-weight:800;font-style:italic}
+.ab-sub{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.ab-sub p{font-size:1.2rem;line-height:1.3;color:var(--dark)}
+.ab-pill{flex:none;width:170px;height:50px;border-radius:40px;background-repeat:no-repeat;filter:grayscale(1);box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.ab-line{display:block;height:1px;margin:20px 0 26px;background:linear-gradient(90deg,var(--red),rgba(179,25,31,.05))}
+.ab-l>p{font-size:.92rem;line-height:1.6;color:#2a2c30;margin-bottom:18px;max-width:440px}
+.ab-b{color:var(--red);font-style:italic;font-weight:700}
+.ab-l .pr-cta{margin-top:12px}
+.ab-r{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:16px;height:520px}
+.ab-i{border-radius:24px;background-repeat:no-repeat;background-color:#ddd;filter:grayscale(1) contrast(1.08);transition:filter .4s}
+.ab-i:hover{filter:grayscale(0)}
+.ab-tall{grid-row:span 2}
+@media(max-width:900px){.ab{grid-template-columns:1fr;gap:40px;text-align:center}.ab-l .pr-tagrow{justify-content:center}.ab-sub{flex-direction:column}.ab-line{background:linear-gradient(90deg,transparent,var(--red),transparent)}.ab-l>p{margin-left:auto;margin-right:auto}.ab-r{height:420px;gap:10px}}
 </style>
 </head>
 <body>
@@ -427,6 +444,19 @@ addEventListener("mouseup",()=>{down=0;t.classList.remove("drag")});t.addEventLi
 (()=>{const t=document.querySelector(".dp-track"),d=[...document.querySelectorAll(".dp-dots i")];if(!t)return;const n=d.length;let k=0;
 setInterval(()=>{k=(k+1)%n;d.forEach((x,j)=>x.classList.toggle("on",j==k))},40000/(n*2))})();
 </script>
+<section class="about" id="empresa"><div class="wrap ab">
+ <div class="ab-l">
+  <div class="pr-tagrow"><span class="pr-tag"><svg width="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>CONHEÇA A NOSSA EMPRESA</span><a href="#processo" class="pr-down" aria-label="Continuar">↓</a></div>
+  <h2 class="ab-t">TRÊS <b>BARRAS</b></h2>
+  <div class="ab-sub"><p>Sua parceira de confiança<br>na serralheria e na obra</p><span class="ab-pill" style="background-image:url(img/hero-desktop.webp);background-size:320.0% auto;background-position:90.9% 36.5%"></span></div>
+  <span class="ab-line"></span>
+  <p>A <b class="ab-b">Perfilados Três Barras</b> atende serralheiros, construtoras e quem está tocando a própria obra em Contagem e região. Aqui você encontra toda a linha para serralheria (tubos, perfis, cantoneiras e chapas) em um só lugar.</p>
+  <p>Também fazemos corte e dobra de chapa sob medida, para o material chegar pronto para usar. Da lista de materiais à entrega, nossa equipe acompanha o pedido para você não perder tempo.</p>
+  <p>Com a <b class="ab-b">Três Barras</b>, você tem o material certo, no prazo combinado, e o atendimento de quem entende de ferro e aço.</p>
+  <a href="https://wa.me/5531981050917" target="_blank" class="pr-cta"><span class="spin"></span>FALAR COM UM ESPECIALISTA</a>
+ </div>
+ <div class="ab-r"><div class="ab-i ab-tall" style="background-image:url(img/hero-mobile.webp);background-size:313.7% auto;background-position:51.5% 100.0%" role="img" aria-label="Tubos e perfis em estoque"></div><div class="ab-i" style="background-image:url(img/hero-desktop.webp);background-size:457.1% auto;background-position:78.7% 91.7%" role="img" aria-label="Cantoneiras"></div><div class="ab-i" style="background-image:url(img/hero-desktop.webp);background-size:581.8% auto;background-position:60.4% 44.9%" role="img" aria-label="Tubos quadrados"></div></div>
+</div></section>
 
 <section class="sec"><div class="wrap dif">
  <div><span class="tag">Diferenciais</span>
