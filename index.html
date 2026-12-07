@@ -459,6 +459,17 @@ h2.fq4-t{font-size:clamp(1.7rem,2.6vw,2.15rem);font-weight:500;letter-spacing:-.
 .pr-cta i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;flex:none}
 .pr-cta:hover{background:var(--red2);box-shadow:0 12px 26px rgba(179,25,31,.25)}
 @media(max-width:600px){.pr-cta{font-size:.7rem;padding:7px 20px 7px 7px}.pr-cta i{width:32px;height:32px}}
+.prods>.wrap{max-width:980px}
+.prods .pr-head{grid-template-columns:auto 1fr;gap:70px}
+.prods{position:relative}
+.pr-track{position:relative;padding:70px max(4%,calc((100vw - 980px)/2)) 60px}
+.prods:after{content:"";position:absolute;left:50%;top:58%;width:min(1100px,95vw);height:340px;transform:translate(-50%,-50%);background:radial-gradient(ellipse at center,rgba(212,42,47,.22),rgba(212,42,47,.07) 45%,transparent 70%);filter:blur(20px);pointer-events:none;z-index:0}
+.prods>*{position:relative;z-index:1}
+.pc{box-shadow:0 22px 45px rgba(179,25,31,.10),0 6px 14px rgba(0,0,0,.04)}
+.pc:hover{box-shadow:0 30px 60px rgba(179,25,31,.18)}
+.pc.tilt{transform:rotate(-5deg) translateY(-10px)}
+@media(max-width:900px){.prods .pr-head{grid-template-columns:1fr;gap:16px}}
+.pr-track{scroll-padding-left:max(4%,calc((100vw - 980px)/2))}
 </style>
 </head>
 <body>
