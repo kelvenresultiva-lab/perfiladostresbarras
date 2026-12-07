@@ -505,7 +505,7 @@ setInterval(()=>{k=(k+1)%n;d.forEach((x,j)=>x.classList.toggle("on",j==k))},4000
 </script>
 <section class="about" id="empresa"><div class="wrap ab">
  <div class="ab-l">
-  <div class="pr-tagrow"><span class="pr-tag"><svg width="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>CONHEÇA A NOSSA EMPRESA</span><a href="#empresa" >↓</a></div>
+  <div class="pr-tagrow"><span class="pr-tag"><svg width="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg>CONHEÇA A NOSSA EMPRESA</span><a href="#faq" class="pr-down" aria-label="Continuar">↓</a></div>
   <h2 class="ab-t">TRÊS <b>BARRAS</b></h2>
   <div class="ab-sub"><p>Sua parceira de confiança<br>na serralheria e na obra</p><span class="ab-pill" style="background-image:url(img/hero-desktop.webp);background-size:320.0% auto;background-position:90.9% 36.5%"></span></div>
   <span class="ab-line"></span>
@@ -544,7 +544,7 @@ setInterval(()=>{k=(k+1)%n;d.forEach((x,j)=>x.classList.toggle("on",j==k))},4000
 t.addEventListener("scroll",()=>{const i=Math.min(d.length-1,Math.round(t.scrollLeft/w()));d.forEach((x,j)=>x.classList.toggle("on",j==i))});
 d.forEach((x,i)=>x.onclick=()=>t.scrollTo({left:i*w(),behavior:"smooth"}));})();</script>
 <section class="faq4" id="faq"><div class="fq4-panel">
- <div class="center"><div class="pr-tagrow" style="justify-content:center"><span class="pr-tag"><svg width="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>A SUA DÚVIDA PODE ESTAR AQUI!</span><a href="#empresa" >↓</a></div>
+ <div class="center"><div class="pr-tagrow" style="justify-content:center"><span class="pr-tag"><svg width="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>A SUA DÚVIDA PODE ESTAR AQUI!</span><a href="#orcamento" class="pr-down" aria-label="Continuar">↓</a></div>
  <h2 class="fq4-t">FAQ - Perguntas frequentes!</h2><span class="dp-line"></span></div>
  <div class="fq4-grid">
   <article class="fq4"><div class="fq4-h"><span class="fq4-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><h3>Vocês fazem entrega?</h3></div><p>Sim. Entregamos em Contagem e região no prazo combinado. Consulte a sua região pelo telefone.</p></article>
